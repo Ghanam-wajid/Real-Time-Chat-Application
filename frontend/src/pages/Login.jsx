@@ -36,7 +36,7 @@ let navigate=useNavigate()
  }
   return (
     <div className='w-full h-[100vh] bg-slate-200 flex items-center justify-center'>
-     <div className='w-full max-w-[500px] h-[550px] bg-white rounded-lg shadow-gray-400 shadow-lg flex flex-col gap-[30px]'>
+     <div className='w-full max-w-[500px] h-[700px] bg-white rounded-lg shadow-gray-400 shadow-lg flex flex-col gap-[30px]'>
         <div className='w-full h-[200px] bg-[#19cdff] rounded-b-[60px] shadow-gray-400 shadow-lg flex items-center justify-center'>
         <h1 className='text-gray-600 font-bold text-[19px]'>Login to <span className='text-white'>LinkUp Chat</span></h1>
         </div>
