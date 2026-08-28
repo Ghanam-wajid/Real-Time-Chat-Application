@@ -45,8 +45,8 @@ function SideBar() {
 
   },[input])
 return (
-    <div className={`lg:w-[30%] w-full h-full overflow-hidden lg:block bg-slate-200 relative ${!selectedUser?"block":"hidden"}`}>
-       <div className='w-[40px] h-[40px] mt-[10px]  rounded-full overflow-hidden flex justify-center items-center  bg-[#20c7ff] shadow-gray-500 shadow-lg cursor-pointer fixed bottom-[20px] left-[10px] z-[50]' onClick={handleLogout}>
+    <div className={`lg:w-[30%] w-full h-full overflow-hidden lg:block bg-slate-200 relative flex flex-col ${!selectedUser?"block":"hidden"}`}>
+       <div className='w-[40px] h-[40px] mt-[10px]  rounded-full overflow-hidden flex justify-center items-center  bg-[#20c7ff] shadow-gray-500 shadow-lg cursor-pointer absolute bottom-[20px] left-[10px] z-[50]' onClick={handleLogout}>
    <BiLogOutCircle  className='w-[25] h-[25px]'/>
   </div>
   {input.length>0 && <div className='flex w-full h-[500px] overflow-y-auto items-center pt-[20px] flex-col gap=[10px] z-[150] absolute top-[250px] bg-white'>
@@ -69,7 +69,7 @@ return (
  ))}
     </div>}
  
-    <div className='w-full min-h-[300px] bg-[#20c7ff] rounded-b-[30%] shadow-gray-400 shadow-lg flex flex-col justify-center px-[20px]'>
+    <div className='w-full min-h-[300px] flex-shrink-0 bg-[#20c7ff] rounded-b-[30%] shadow-gray-400 shadow-lg flex flex-col justify-center px-[20px]'>
     <h1 className='font-bold text-white text-[30px]'>LinkUP Chat</h1>
     <div className='w-full flex justify-between items-center'>
     <h1 className='text-gray-800 font-bold text-[25px]'>hii , {userData.name || "user"}</h1>
@@ -77,7 +77,7 @@ return (
     <img src={userData.image || dp} alt="" className='h-full w-full object-cover'/>
   </div>
 </div>
-<div className='w-full flex items-center gap-[20px] overflow-y-auto py-[10px]'>
+<div className='w-full flex items-center gap-[20px] overflow-y-auto py-[10px] flex-shrink-0'>
   {!search &&  <div className='w-[60px] h-[60px] mt-[10px]  rounded-full overflow-hidden flex justify-center items-center bg-white shadow-gray-500 shadow-sm cursor-pointer' onClick={()=>setSearch(true)}>
    <IoIosSearch className='w-[25] h-[25px]'/>
   </div>}
@@ -91,7 +91,7 @@ return (
 </div>
     </div>
 
-    <div className='w-full h-[60%] overflow-y-auto flex flex-col gap-[20px] items-center mt-[20px]'>
+    <div className='w-full flex-1 min-h-0 overflow-y-auto flex flex-col gap-[20px] items-center mt-[20px]'>
   {otherUsers?.map((user)=>(
     <div key={user._id} className='w-[95%] h-[60px] flex justify-start items-center gap-[20px] bg-white shadow-gray-500 shadow-lg rounded-full hover:bg-[#20b8ff] cursor-pointer' onClick={()=>dispatch(setSelectedUser(user))}>
    <div className='relative rounded-full shadow-gray-500 shadow-lg flex justify-center items-center mt-[10px]'>

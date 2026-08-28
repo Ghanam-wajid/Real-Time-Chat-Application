@@ -76,7 +76,7 @@ function MessageArea() {
   <h1  className='text-white font-semibold text-[20px]'>{selectedUser?.name || "user"}</h1>
     </div>
 
-    <div className='w-full h-[78vh] flex flex-col pt-[50px] pb-[100px] px-[20px] overflow-auto  gap-[20px]'>
+    <div className='w-full h-[78dvh] flex flex-col pt-[50px] pb-[100px] px-[20px] overflow-auto  gap-[20px]'>
 
 {showPicker && <div className='absolute bottom-[120px] left-[20px]'><EmojiPicker width={250} height={350} className='shadow-lg z-[100]' onEmojiClick={onEmojiClick}/></div> }
 

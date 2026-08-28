@@ -9,7 +9,7 @@ function Home() {
   let {SelectedUser}=useSelector(state=>state.user)
   getMessage()
   return (
-    <div className='w-full h-[100vh] flex'>
+    <div className='w-full h-[100dvh] flex'>
     <SideBar/>
     <MessageArea/>
     </div>
